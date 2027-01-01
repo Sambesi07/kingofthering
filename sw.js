@@ -1,6 +1,6 @@
 // Hält die App ohne Internet lauffähig. Daten und Fotos liegen nicht hier, sondern in IndexedDB.
 // Eine neue Version wartet, bis sie auf Knopfdruck freigegeben oder die App ganz geschlossen wurde.
-const LAGER = 'kor-d23e39bc1f8f', DATEIEN = ["assets/index-BQk1roBU.js","assets/index-R_1w9tGc.css","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const LAGER = 'kor-64d0cc1e2b7d', DATEIEN = ["assets/index-IpNX58T6.css","assets/index-tPxN9gy0.js","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
 self.addEventListener('install', (e) => e.waitUntil(
   caches.open(LAGER).then((c) => c.addAll(DATEIEN.map((f) => new Request(f, { cache: 'reload' })))),
 ));
